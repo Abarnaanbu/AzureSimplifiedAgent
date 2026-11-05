@@ -1,0 +1,21 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv*/
+venv/
+
+# Generated dependencies and build output
+node_modules/
+dist/
+
+# Python caches and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local logs and databases
+*.log
+*.sqlite
+*.sqlite3
+*.db
